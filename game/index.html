@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Getaway — Turkey Escape</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="wrap">
+  <div id="stage">
+    <canvas id="game" width="960" height="540" aria-label="Gobble Getaway: a turkey runs from the farmer toward the Wild Woods. Jump the ovens and knives, duck the thrown knives, collect corn."></canvas>
+    <div id="hud">
+      <span class="hud-item">Score <b id="hud-score">0</b></span>
+      <span class="hud-item">Distance <b id="hud-dist">0 m / 1500 m</b></span>
+      <span class="hud-item hearts" id="hud-hearts" aria-label="lives">♥♥♥</span>
+      <span class="hud-item dim" id="hud-best">Best 0</span>
+      <span class="hud-spacer"></span>
+      <button id="btn-mute" class="icon-btn" title="Mute (M)">🔊</button>
+      <button id="btn-pause" class="icon-btn" title="Pause (P)">⏸</button>
+    </div>
+    <div id="overlay"></div>
+    <div id="touch">
+      <button id="btn-duck" class="ctl">⬇ DUCK</button>
+      <button id="btn-jump" class="ctl">⬆ JUMP</button>
+    </div>
+  </div>
+  <p id="hint">Space / ↑ jump · ↓ duck · P pause · M mute · Click the game to jump</p>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
